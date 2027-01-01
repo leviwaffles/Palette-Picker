@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector recreation of the dropper SVG: diagonal pipette with coral
+     liquid, palette dots, and a droplet on a dark navy ground. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Ground -->
+    <path
+        android:pathData="M0,0 H512 V512 H0 Z"
+        android:fillColor="#141B2E" />
+
+    <!-- Palette dots, top-left -->
+    <path android:pathData="M74,74 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#FF6B6B" />
+    <path android:pathData="M112,74 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#FFC53D" />
+    <path android:pathData="M150,74 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#4ECDC4" />
+    <path android:pathData="M188,74 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#A78BFA" />
+
+    <!-- Pipette, drawn vertically then rotated 45 degrees -->
+    <group
+        android:rotation="45"
+        android:pivotX="270"
+        android:pivotY="270">
+
+        <!-- Glass tube -->
+        <path
+            android:pathData="M250,190 H290 Q290,190 290,190 V385 H250 V190 Q250,190 250,190 Z"
+            android:fillColor="#E2E8F0" />
+
+        <!-- Coral liquid inside the tube -->
+        <path
+            android:pathData="M250,272 Q270,260 290,272 L290,428 L250,428 Z"
+            android:fillColor="#FF6B6B" />
+
+        <!-- Glass tip -->
+        <path
+            android:pathData="M250,385 L290,385 L270,428 Z"
+            android:fillColor="#E2E8F0" />
+
+        <!-- Measurement ticks -->
+        <path
+            android:pathData="M282,212 H290 M282,238 H290 M282,264 H290"
+            android:strokeColor="#64748B"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000" />
+
+        <!-- Neck -->
+        <path
+            android:pathData="M246,168 H294 Q294,168 294,176 V190 Q294,198 286,198 H254 Q246,198 246,190 V176 Q246,168 246,168 Z"
+            android:fillColor="#CBD5E1" />
+
+        <!-- Rubber bulb -->
+        <path
+            android:pathData="M270,52 C310,52 332,84 332,116 C332,148 314,168 296,176 L244,176 C226,168 208,148 208,116 C208,84 230,52 270,52 Z"
+            android:fillColor="#2B364E" />
+
+        <!-- Bulb highlight -->
+        <path
+            android:pathData="M248,95 m-12,0 a12,26 -18 1,0 24,0 a12,26 -18 1,0 -24,0"
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.35" />
+
+    </group>
+
+    <!-- Droplet at the tip -->
+    <path
+        android:pathData="M130,382 C145,402 150,413 150,423 C150,438 140,448 130,448 C120,448 110,438 110,423 C110,413 115,402 130,382 Z"
+        android:fillColor="#FF6B6B" />
+    <path
+        android:pathData="M124,424 m-5,0 a5,9 -15 1,0 10,0 a5,9 -15 1,0 -10,0"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.55" />
+
+    <!-- Hex code chip, lower right -->
+    <path
+        android:pathData="M272,350 H480 Q496,350 496,366 V400 Q496,416 480,416 H272 Q256,416 256,400 V366 Q256,350 272,350 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.10" />
+    <path android:pathData="M302,383 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0"
+        android:fillColor="#FF6B6B" />
+</vector>
